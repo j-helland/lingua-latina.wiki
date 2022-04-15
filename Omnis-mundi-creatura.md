@@ -1,5 +1,5 @@
 # Original
-_Omnis mundi creatura\
+_Omnis mundi [creatura](Vocabulum.md#Miscellaneous)\
 quasi liber et pictura\
 nobis est in speculum:\
 nostrae vitae, nostrae mortis,\
