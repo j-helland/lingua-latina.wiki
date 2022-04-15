@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "translations/Omnis mundi creatura.md",
+            "file": "Home.md",
             "mode": "source",
             "source": false
           }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "translations/Omnis mundi creatura.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -89,7 +89,8 @@
   },
   "active": "a0b1eea868a8e0a7",
   "lastOpenFiles": [
-    "translations/Omnis mundi creatura.md",
-    "Home.md"
+    "Home.md",
+    "Omnis-mundi-creatura.md",
+    "translations/Omnis mundi creatura.md"
   ]
 }
