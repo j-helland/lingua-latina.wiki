@@ -3,5 +3,6 @@
   "livePreview": true,
   "vimMode": true,
   "defaultViewMode": "preview",
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "promptDelete": false
 }
