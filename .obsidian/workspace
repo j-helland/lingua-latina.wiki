@@ -7,8 +7,12 @@
         "id": "a0b1eea868a8e0a7",
         "type": "leaf",
         "state": {
-          "type": "empty",
-          "state": {}
+          "type": "markdown",
+          "state": {
+            "file": "Home.md",
+            "mode": "source",
+            "source": false
+          }
         }
       }
     ],
@@ -65,6 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -79,16 +84,15 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "active": "a0b1eea868a8e0a7",
   "lastOpenFiles": [
-    "asdfasdfasdf.md",
     "Home.md",
+    "Omnis-mundi-creatura.md",
+    "asdfasdfasdf.md",
     "Vocabulum.md",
     "stuff.md",
-    "Omnis-mundi-creatura.md",
     "translations/Omnis mundi creatura.md"
   ]
 }
