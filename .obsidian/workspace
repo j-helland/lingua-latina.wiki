@@ -10,24 +10,10 @@
           "type": "markdown",
           "state": {
             "file": "Resources.md",
-            "mode": "preview",
-            "source": false
-          }
-        },
-        "group": "6d9cef111d3ae97b"
-      },
-      {
-        "id": "3456be0e6c66ef2e",
-        "type": "leaf",
-        "state": {
-          "type": "markdown",
-          "state": {
-            "file": "Resources.md",
             "mode": "source",
             "source": false
           }
-        },
-        "group": "6d9cef111d3ae97b"
+        }
       }
     ],
     "direction": "vertical"
@@ -101,9 +87,10 @@
     "width": 277.5,
     "collapsed": true
   },
-  "active": "3456be0e6c66ef2e",
+  "active": "a0b1eea868a8e0a7",
   "lastOpenFiles": [
     "Resources.md",
+    "lingua_latina_exercises.pdf",
     "Home.md",
     "Omnis-mundi-creatura.md",
     "asdfasdfasdf.md",
