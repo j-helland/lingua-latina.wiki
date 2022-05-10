@@ -15,7 +15,3 @@
 # Reading Material
 - [First Oration of Cicero Against Cataline](https://archive.org/details/firstorationcic00cicegoog/mode/2up?view=theater)
 
-# Latin Examples
-|  |   | The Senate and the Roman People |
-| -------------------------------- | --------------------------------- | --- |
-|                                  |                                   |     |
