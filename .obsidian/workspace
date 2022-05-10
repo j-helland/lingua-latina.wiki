@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Resources.md",
+            "file": "Latin Examples.md",
             "mode": "source",
             "source": false
           }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Resources.md",
+                "file": "Latin Examples.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -89,6 +89,7 @@
   },
   "active": "a0b1eea868a8e0a7",
   "lastOpenFiles": [
+    "Latin Examples.md",
     "Resources.md",
     "lingua_latina_answer_keys.pdf",
     "lingua_latina_exercises.pdf",
