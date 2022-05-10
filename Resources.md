@@ -1,5 +1,5 @@
 
-## Lingua Latina: Familia Romana
+# Lingua Latina: Familia Romana
 #### Problems and Answers
 - [Lingua Latina: Familia Romana Answer Key](lingua_latina_answer_keys.pdf)
 - [Lingua Latina: Familia Romana Additional Exercises](lingua_latina_exercises.pdf)
@@ -12,5 +12,5 @@
 - [Chapter 4](https://www.youtube.com/watch?v=CPeqeXZWs8A&list=PLU1WuLg45SiyrXahjvFahDuA060P487pV&index=13)
 - [Chapter 5](https://www.youtube.com/watch?v=jqMhBf5b7rE&list=PLU1WuLg45SiyrXahjvFahDuA060P487pV&index=15)
 - [Chapter 6](https://www.youtube.com/watch?v=M76OXtaS9Lk&list=PLU1WuLg45SiyrXahjvFahDuA060P487pV&index=18)
-## Reading Material
+# Reading Material
 - [First Oration of Cicero Against Cataline](https://archive.org/details/firstorationcic00cicegoog/mode/2up?view=theater)
