@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Resources.md",
+            "file": "Latin Examples.md",
             "mode": "preview",
             "source": false
           }
@@ -69,7 +69,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Resources.md",
+                "file": "Latin Examples.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,13 +98,13 @@
   },
   "active": "a0b1eea868a8e0a7",
   "lastOpenFiles": [
-    "Resources.md",
     "Latin Examples.md",
+    "Resources.md",
+    "lingua_latina_exercises.pdf",
+    "Home.md",
     "SPQR_Dedication.jpg",
     "Vocabulum.md",
-    "Home.md",
     "lingua_latina_answer_keys.pdf",
-    "lingua_latina_exercises.pdf",
     "Omnis-mundi-creatura.md",
     "asdfasdfasdf.md",
     "stuff.md"
